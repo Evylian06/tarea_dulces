@@ -1,34 +1,7 @@
 <script>
-// Toggle sidebar for mobile
-function toggleSidebar() {
-    const sidebar = document.querySelector('.sidebar');
-    const mainContent = document.querySelector('.main-content');
-    
-    sidebar.classList.toggle('active');
-    mainContent.classList.toggle('expanded');
-}
-
-// Toggle sidebar on mobile
+// Mobile navigation functionality
 document.addEventListener('DOMContentLoaded', function() {
-    const navToggle = document.querySelector('.nav-toggle');
-    if (navToggle) {
-        navToggle.addEventListener('click', toggleSidebar);
-    }
-
-    // Close sidebar when clicking outside on mobile
-    document.addEventListener('click', function(event) {
-        const sidebar = document.querySelector('.sidebar');
-        const navToggle = document.querySelector('.nav-toggle');
-        
-        if (window.innerWidth <= 768 && 
-            sidebar.classList.contains('active') && 
-            !sidebar.contains(event.target) && 
-            !navToggle.contains(event.target)) {
-            toggleSidebar();
-        }
-    });
-
-    // Handle window resize
+    // Handle window resize for responsive behavior
     window.addEventListener('resize', function() {
         const sidebar = document.querySelector('.sidebar');
         const mainContent = document.querySelector('.main-content');

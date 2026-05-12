@@ -3,39 +3,40 @@ $current_page = isset($_GET['page']) ? $_GET['page'] : 'dashboard';
 $user = getCurrentUser();
 ?>
 
-<!-- Mobile Navigation Bar -->
+<!-- Mobile Navigation Bar - Standard Mobile Design -->
 <nav class="mobile-nav">
     <div class="mobile-nav-container">
-        <button class="nav-toggle" onclick="toggleSidebar()">
-            <span class="material-icons">menu</span>
-        </button>
+        <div class="mobile-nav-title">
+            <span class="material-icons" style="vertical-align: middle; margin-right: 5px;">cake</span>
+            Dulces Artesanales
+        </div>
         <ul class="nav-menu">
             <li>
-                <a href="index.php?page=dashboard" class="<?php echo $current_page == 'dashboard' ? 'active' : ''; ?>">
+                <a href="/dulces_artesanales/views/dashboard/index.php?page=dashboard" class="<?php echo $current_page == 'dashboard' ? 'active' : ''; ?>">
                     <span class="material-icons">dashboard</span>
                     <span>Inicio</span>
                 </a>
             </li>
             <li>
-                <a href="index.php?page=clients" class="<?php echo $current_page == 'clients' ? 'active' : ''; ?>">
+                <a href="/dulces_artesanales/views/clients/index.php?page=clients" class="<?php echo $current_page == 'clients' ? 'active' : ''; ?>">
                     <span class="material-icons">people</span>
                     <span>Clientes</span>
                 </a>
             </li>
             <li>
-                <a href="index.php?page=products" class="<?php echo $current_page == 'products' ? 'active' : ''; ?>">
+                <a href="/dulces_artesanales/views/products/index.php?page=products" class="<?php echo $current_page == 'products' ? 'active' : ''; ?>">
                     <span class="material-icons">inventory_2</span>
                     <span>Productos</span>
                 </a>
             </li>
             <li>
-                <a href="index.php?page=orders" class="<?php echo $current_page == 'orders' ? 'active' : ''; ?>">
+                <a href="/dulces_artesanales/views/orders/index.php?page=orders" class="<?php echo $current_page == 'orders' ? 'active' : ''; ?>">
                     <span class="material-icons">shopping_cart</span>
                     <span>Pedidos</span>
                 </a>
             </li>
             <li>
-                <a href="../controllers/AuthController.php?action=logout">
+                <a href="/dulces_artesanales/controllers/AuthController.php?action=logout">
                     <span class="material-icons">logout</span>
                     <span>Salir</span>
                 </a>
