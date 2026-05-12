@@ -1,12 +1,15 @@
 <main class="main-content">
     <div class="container">
-        <div class="d-flex justify-content-between align-items-center mb-2">
-            <h1 style="color: var(--dark-green);">
-                <span class="material-icons" style="vertical-align: middle; margin-right: 10px;">inventory_2</span>
-                Productos
-            </h1>
+        <div class="page-header">
+            <div>
+                <h1 class="page-title">
+                    <span class="material-icons">inventory_2</span>
+                    Productos
+                </h1>
+                <p class="page-subtitle">Catalogo, precios y stock de la pasteleria.</p>
+            </div>
             <a href="index.php?page=products&action=new" class="btn btn-primary">
-                <span class="material-icons" style="margin-right: 8px;">add</span>
+                <span class="material-icons">add</span>
                 Nuevo Producto
             </a>
         </div>
@@ -24,7 +27,7 @@
         <?php endif; ?>
 
         <!-- Search and Filters -->
-        <div class="card mb-2">
+        <div class="card mb-2 products-toolbar">
             <form method="GET" action="index.php">
                 <input type="hidden" name="page" value="products">
                 <input type="hidden" name="action" value="search">
@@ -44,8 +47,8 @@
             
             <!-- Category Filter -->
             <?php if (!empty($categories)): ?>
-                <div style="margin-top: 1rem;">
-                    <p style="font-weight: 500; margin-bottom: 0.5rem;">Filtrar por categoría:</p>
+                <div class="category-filter">
+                    <p>Filtrar por categoria:</p>
                     <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
                         <a href="index.php?page=products" class="btn btn-sm <?php echo !isset($_GET['cat']) ? 'btn-primary' : 'btn-secondary'; ?>">
                             Todos
@@ -62,7 +65,7 @@
         </div>
 
         <!-- Products Table -->
-        <div class="card">
+        <div class="card products-table">
             <div style="overflow-x: auto;">
                 <table class="table">
                     <thead>

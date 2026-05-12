@@ -10,7 +10,7 @@ $order_data = $order_info;
             Eliminar Pedido #<?php echo $order_data['id_pedido']; ?>
         </h1>
 
-        <div class="card">
+        <div class="card order-form-card">
             <div style="background: #fff3cd; border: 1px solid #ffeaa7; border-radius: 10px; padding: 1rem; margin-bottom: 1.5rem;">
                 <p style="color: #856404; margin: 0;">
                     <span class="material-icons" style="vertical-align: middle; margin-right: 8px;">warning</span>

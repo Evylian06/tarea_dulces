@@ -1,12 +1,15 @@
 <main class="main-content">
     <div class="container">
-        <div class="d-flex justify-content-between align-items-center mb-2">
-            <h1 style="color: var(--dark-green);">
-                <span class="material-icons" style="vertical-align: middle; margin-right: 10px;">people</span>
-                Clientes
-            </h1>
+        <div class="page-header">
+            <div>
+                <h1 class="page-title">
+                    <span class="material-icons">people</span>
+                    Clientes
+                </h1>
+                <p class="page-subtitle">Registro y seguimiento de compradores de la empresa.</p>
+            </div>
             <a href="index.php?page=clients&action=new" class="btn btn-primary">
-                <span class="material-icons" style="margin-right: 8px;">add</span>
+                <span class="material-icons">add</span>
                 Nuevo Cliente
             </a>
         </div>
@@ -24,7 +27,7 @@
         <?php endif; ?>
 
         <!-- Search -->
-        <div class="card mb-2">
+        <div class="card mb-2 clients-toolbar">
             <form method="GET" action="index.php">
                 <input type="hidden" name="page" value="clients">
                 <input type="hidden" name="action" value="search">
@@ -44,7 +47,7 @@
         </div>
 
         <!-- Clients Table -->
-        <div class="card">
+        <div class="card clients-table">
             <div style="overflow-x: auto;">
                 <table class="table">
                     <thead>

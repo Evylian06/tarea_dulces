@@ -1,0 +1,29 @@
+.orders-toolbar {
+    border-left: 4px solid var(--accent-mint);
+}
+
+.status-filter {
+    margin-top: 1rem;
+}
+
+.status-filter p {
+    color: var(--brand-plum);
+    font-weight: 700;
+    margin-bottom: 0.55rem;
+}
+
+.orders-table tbody td:first-child {
+    color: var(--brand-mauve);
+    font-weight: 800;
+}
+
+.order-form-card {
+    max-width: 980px;
+}
+
+.order-total {
+    background: #fff8fd;
+    border-color: var(--brand-pink);
+    color: var(--brand-plum);
+    font-weight: 800;
+}

@@ -5,7 +5,7 @@
             Nuevo Cliente
         </h1>
 
-        <div class="card">
+        <div class="card client-form-card">
             <form method="POST" action="index.php?page=clients">
                 <input type="hidden" name="create" value="1">
                 

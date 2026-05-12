@@ -5,7 +5,7 @@
             Nuevo Producto
         </h1>
 
-        <div class="card">
+        <div class="card product-form-card">
             <form method="POST" action="index.php?page=products">
                 <input type="hidden" name="create" value="1">
                 

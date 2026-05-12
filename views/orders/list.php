@@ -1,12 +1,15 @@
 <main class="main-content">
     <div class="container">
-        <div class="d-flex justify-content-between align-items-center mb-2">
-            <h1 style="color: var(--dark-green);">
-                <span class="material-icons" style="vertical-align: middle; margin-right: 10px;">shopping_cart</span>
-                Pedidos
-            </h1>
+        <div class="page-header">
+            <div>
+                <h1 class="page-title">
+                    <span class="material-icons">shopping_cart</span>
+                    Pedidos
+                </h1>
+                <p class="page-subtitle">Ventas, estados y totales de cada pedido.</p>
+            </div>
             <a href="index.php?page=orders&action=new" class="btn btn-primary">
-                <span class="material-icons" style="margin-right: 8px;">add_shopping_cart</span>
+                <span class="material-icons">add_shopping_cart</span>
                 Nuevo Pedido
             </a>
         </div>
@@ -24,7 +27,7 @@
         <?php endif; ?>
 
         <!-- Search and Filters -->
-        <div class="card mb-2">
+        <div class="card mb-2 orders-toolbar">
             <form method="GET" action="index.php">
                 <input type="hidden" name="page" value="orders">
                 <input type="hidden" name="action" value="search">
@@ -43,8 +46,8 @@
             </form>
             
             <!-- Status Filter -->
-            <div style="margin-top: 1rem;">
-                <p style="font-weight: 500; margin-bottom: 0.5rem;">Filtrar por estado:</p>
+            <div class="status-filter">
+                <p>Filtrar por estado:</p>
                 <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
                     <a href="index.php?page=orders" class="btn btn-sm <?php echo !isset($_GET['s']) ? 'btn-primary' : 'btn-secondary'; ?>">
                         Todos
@@ -55,13 +58,13 @@
                     <a href="index.php?page=orders&action=status&s=procesando" class="btn btn-sm <?php echo (isset($_GET['s']) && $_GET['s'] == 'procesando') ? 'btn-primary' : 'btn-secondary'; ?>">
                         Procesando
                     </a>
-                    <a href="index.php?page=orders&action=status=s=enviado" class="btn btn-sm <?php echo (isset($_GET['s']) && $_GET['s'] == 'enviado') ? 'btn-primary' : 'btn-secondary'; ?>">
+                    <a href="index.php?page=orders&action=status&s=enviado" class="btn btn-sm <?php echo (isset($_GET['s']) && $_GET['s'] == 'enviado') ? 'btn-primary' : 'btn-secondary'; ?>">
                         Enviados
                     </a>
-                    <a href="index.php?page=orders&action=status=s=entregado" class="btn btn-sm <?php echo (isset($_GET['s']) && $_GET['s'] == 'entregado') ? 'btn-primary' : 'btn-secondary'; ?>">
+                    <a href="index.php?page=orders&action=status&s=entregado" class="btn btn-sm <?php echo (isset($_GET['s']) && $_GET['s'] == 'entregado') ? 'btn-primary' : 'btn-secondary'; ?>">
                         Entregados
                     </a>
-                    <a href="index.php?page=orders&action=status=s=cancelado" class="btn btn-sm <?php echo (isset($_GET['s']) && $_GET['s'] == 'cancelado') ? 'btn-primary' : 'btn-secondary'; ?>">
+                    <a href="index.php?page=orders&action=status&s=cancelado" class="btn btn-sm <?php echo (isset($_GET['s']) && $_GET['s'] == 'cancelado') ? 'btn-primary' : 'btn-secondary'; ?>">
                         Cancelados
                     </a>
                 </div>
@@ -69,7 +72,7 @@
         </div>
 
         <!-- Orders Table -->
-        <div class="card">
+        <div class="card orders-table">
             <div style="overflow-x: auto;">
                 <table class="table">
                     <thead>

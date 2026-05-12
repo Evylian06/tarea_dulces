@@ -5,7 +5,7 @@
             Nuevo Pedido
         </h1>
 
-        <div class="card">
+        <div class="card order-form-card">
             <form method="POST" action="index.php?page=orders" id="orderForm">
                 <input type="hidden" name="create" value="1">
                 

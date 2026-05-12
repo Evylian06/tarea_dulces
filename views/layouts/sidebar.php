@@ -3,7 +3,7 @@ $current_page = isset($_GET['page']) ? $_GET['page'] : 'dashboard';
 $user = getCurrentUser();
 ?>
 
-<!-- Mobile Navigation Bar - Bottom Navigation like WhatsApp -->
+<!-- Mobile Navigation Bar -->
 <nav class="mobile-nav">
     <div class="mobile-nav-container">
         <ul class="nav-menu">
@@ -44,52 +44,62 @@ $user = getCurrentUser();
 <!-- Desktop Sidebar -->
 <aside class="sidebar">
     <div class="sidebar-header">
-        <h2>Dulces Artesanales</h2>
-        <p style="font-size: 0.9rem; opacity: 0.8;">
-            <span class="material-icons" style="font-size: 1rem;">person</span>
-            <?php echo htmlspecialchars($user['username']); ?>
-        </p>
+        <div class="brand-mark">
+            <span class="brand-icon material-icons">bakery_dining</span>
+            <div class="brand-text">
+                <strong>Dulces Artesanales</strong>
+                <span>Gestion comercial</span>
+            </div>
+        </div>
+
+        <div class="user-chip">
+            <span class="material-icons">account_circle</span>
+            <div>
+                <strong><?php echo htmlspecialchars($user['username']); ?></strong>
+                <span><?php echo htmlspecialchars($user['role']); ?></span>
+            </div>
+        </div>
     </div>
-    
+
     <ul class="sidebar-menu">
         <li>
-            <a href="index.php?page=dashboard" class="<?php echo $current_page == 'dashboard' ? 'active' : ''; ?>">
+            <a href="/dulces_artesanales/views/dashboard/index.php?page=dashboard" class="<?php echo $current_page == 'dashboard' ? 'active' : ''; ?>">
                 <span class="material-icons">dashboard</span>
                 Dashboard
             </a>
         </li>
         <li>
-            <a href="index.php?page=clients" class="<?php echo $current_page == 'clients' ? 'active' : ''; ?>">
+            <a href="/dulces_artesanales/views/clients/index.php?page=clients" class="<?php echo $current_page == 'clients' ? 'active' : ''; ?>">
                 <span class="material-icons">people</span>
                 Clientes
             </a>
         </li>
         <li>
-            <a href="index.php?page=products" class="<?php echo $current_page == 'products' ? 'active' : ''; ?>">
+            <a href="/dulces_artesanales/views/products/index.php?page=products" class="<?php echo $current_page == 'products' ? 'active' : ''; ?>">
                 <span class="material-icons">inventory_2</span>
                 Productos
             </a>
         </li>
         <li>
-            <a href="index.php?page=orders" class="<?php echo $current_page == 'orders' ? 'active' : ''; ?>">
+            <a href="/dulces_artesanales/views/orders/index.php?page=orders" class="<?php echo $current_page == 'orders' ? 'active' : ''; ?>">
                 <span class="material-icons">shopping_cart</span>
                 Pedidos
             </a>
         </li>
-        
-        <?php if ($user['role'] === 'admin'): ?>
-        <li style="margin-top: 2rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.2);">
-            <a href="index.php?page=users" class="<?php echo $current_page == 'users' ? 'active' : ''; ?>">
+
+        <?php if ($user['role'] === 'admin' && file_exists(__DIR__ . '/../users/index.php')): ?>
+        <li class="menu-divider">
+            <a href="/dulces_artesanales/views/users/index.php?page=users" class="<?php echo $current_page == 'users' ? 'active' : ''; ?>">
                 <span class="material-icons">admin_panel_settings</span>
                 Usuarios
             </a>
         </li>
         <?php endif; ?>
-        
-        <li style="margin-top: auto; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.2);">
-            <a href="../controllers/AuthController.php?action=logout">
+
+        <li class="menu-divider">
+            <a href="/dulces_artesanales/controllers/AuthController.php?action=logout">
                 <span class="material-icons">logout</span>
-                Cerrar Sesión
+                Cerrar Sesion
             </a>
         </li>
     </ul>

@@ -10,7 +10,7 @@ $order_data = $order_info;
             Editar Pedido #<?php echo $order_data['id_pedido']; ?>
         </h1>
 
-        <div class="card">
+        <div class="card order-form-card">
             <form method="POST" action="index.php?page=orders">
                 <input type="hidden" name="update" value="1">
                 <input type="hidden" name="id_pedido" value="<?php echo $order_data['id_pedido']; ?>">

@@ -3,6 +3,7 @@ require_once '../../config/auth.php';
 requireLogin();
 
 $page_title = "Productos - Dulces Artesanales";
+$page_css = "products.css";
 require_once '../layouts/header.php';
 require_once '../layouts/sidebar.php';
 

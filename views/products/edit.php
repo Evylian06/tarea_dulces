@@ -5,7 +5,7 @@
             Editar Producto
         </h1>
 
-        <div class="card">
+        <div class="card product-form-card">
             <form method="POST" action="index.php?page=products">
                 <input type="hidden" name="update" value="1">
                 <input type="hidden" name="id_producto" value="<?php echo $product->id_producto; ?>">
@@ -38,7 +38,7 @@
 
                 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
                     <div class="form-group">
-                        <label for="precio">Precio ($) *</label>
+                        <label for="precio">Precio (S/) *</label>
                         <input type="number" id="precio" name="precio" class="form-control" required 
                                step="0.01" min="0.01" value="<?php echo htmlspecialchars($product->precio); ?>">
                     </div>

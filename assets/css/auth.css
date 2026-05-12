@@ -1,0 +1,47 @@
+.auth-container {
+    background:
+        linear-gradient(135deg, rgba(74, 36, 91, 0.94), rgba(155, 93, 229, 0.78)),
+        linear-gradient(45deg, #ffe4f3, #efe0ff);
+}
+
+.auth-shell {
+    border-color: rgba(255, 255, 255, 0.22);
+}
+
+.auth-panel {
+    background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02)),
+        rgba(74, 36, 91, 0.18);
+}
+
+.auth-panel .brand-icon {
+    background: linear-gradient(135deg, #ffd1ea, var(--brand-pink));
+}
+
+.auth-panel h1 {
+    color: var(--white);
+}
+
+.auth-card {
+    border-left: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.auth-card .btn-primary {
+    margin-top: 0.35rem;
+}
+
+.auth-card a {
+    color: var(--brand-mauve);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.auth-card a:hover {
+    color: var(--brand-pink);
+}
+
+@media (max-width: 980px) {
+    .auth-card {
+        border-left: 0;
+    }
+}

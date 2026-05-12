@@ -1,0 +1,24 @@
+.clients-toolbar {
+    border-left: 4px solid var(--brand-pink);
+}
+
+.clients-toolbar .form-control {
+    background: #fffafd;
+}
+
+.clients-table .table th {
+    background: #f8edf8;
+}
+
+.clients-table tbody td:first-child {
+    color: var(--brand-mauve);
+    font-weight: 750;
+}
+
+.client-form-card {
+    max-width: 860px;
+}
+
+.client-form-card textarea {
+    resize: vertical;
+}

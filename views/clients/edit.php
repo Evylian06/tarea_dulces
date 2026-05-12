@@ -5,7 +5,7 @@
             Editar Cliente
         </h1>
 
-        <div class="card">
+        <div class="card client-form-card">
             <form method="POST" action="index.php?page=clients">
                 <input type="hidden" name="update" value="1">
                 <input type="hidden" name="id_cliente" value="<?php echo $client->id_cliente; ?>">

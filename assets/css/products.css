@@ -1,0 +1,29 @@
+.products-toolbar {
+    border-left: 4px solid var(--brand-lilac);
+}
+
+.category-filter {
+    margin-top: 1rem;
+}
+
+.category-filter p {
+    color: var(--brand-plum);
+    font-weight: 700;
+    margin-bottom: 0.55rem;
+}
+
+.products-table strong {
+    color: var(--brand-plum);
+}
+
+.products-table small {
+    color: var(--gray);
+}
+
+.product-form-card {
+    max-width: 920px;
+}
+
+.product-form-card textarea {
+    resize: vertical;
+}
