@@ -21,11 +21,11 @@ switch ($action) {
                 $_SESSION['email'] = $user->correo;
                 $_SESSION['role'] = $user->rol;
                 
-                header("Location: ../views/dashboard/index.php");
+                header("Location: /dulces_artesanales/views/dashboard/index.php");
                 exit();
             } else {
                 $error = "Correo o contraseña incorrectos";
-                header("Location: ../views/auth/login.php?error=" . urlencode($error));
+                header("Location: /dulces_artesanales/views/auth/login.php?error=" . urlencode($error));
                 exit();
             }
         }
@@ -40,41 +40,41 @@ switch ($action) {
 
             if (empty($user->nombre_usuario) || empty($user->correo) || empty($user->contrasena)) {
                 $error = "Todos los campos son obligatorios";
-                header("Location: ../views/auth/register.php?error=" . urlencode($error));
+                header("Location: /dulces_artesanales/views/auth/register.php?error=" . urlencode($error));
                 exit();
             }
 
             if ($user->contrasena !== $confirm_password) {
                 $error = "Las contraseñas no coinciden";
-                header("Location: ../views/auth/register.php?error=" . urlencode($error));
+                header("Location: /dulces_artesanales/views/auth/register.php?error=" . urlencode($error));
                 exit();
             }
 
             if (strlen($user->contrasena) < 6) {
                 $error = "La contraseña debe tener al menos 6 caracteres";
-                header("Location: ../views/auth/register.php?error=" . urlencode($error));
+                header("Location: /dulces_artesanales/views/auth/register.php?error=" . urlencode($error));
                 exit();
             }
 
             if ($user->emailExists()) {
                 $error = "Este correo electrónico ya está registrado";
-                header("Location: ../views/auth/register.php?error=" . urlencode($error));
+                header("Location: /dulces_artesanales/views/auth/register.php?error=" . urlencode($error));
                 exit();
             }
 
             if ($user->usernameExists()) {
                 $error = "Este nombre de usuario ya está en uso";
-                header("Location: ../views/auth/register.php?error=" . urlencode($error));
+                header("Location: /dulces_artesanales/views/auth/register.php?error=" . urlencode($error));
                 exit();
             }
 
             if ($user->register()) {
                 $success = "Usuario registrado exitosamente";
-                header("Location: ../views/auth/login.php?success=" . urlencode($success));
+                header("Location: /dulces_artesanales/views/auth/login.php?success=" . urlencode($success));
                 exit();
             } else {
                 $error = "Error al registrar el usuario";
-                header("Location: ../views/auth/register.php?error=" . urlencode($error));
+                header("Location: /dulces_artesanales/views/auth/register.php?error=" . urlencode($error));
                 exit();
             }
         }
@@ -82,12 +82,12 @@ switch ($action) {
 
     case 'logout':
         session_destroy();
-        header("Location: ../views/auth/login.php");
+        header("Location: /dulces_artesanales/views/auth/login.php");
         exit();
         break;
 
     default:
-        header("Location: ../views/auth/login.php");
+        header("Location: /dulces_artesanales/views/auth/login.php");
         exit();
         break;
 }

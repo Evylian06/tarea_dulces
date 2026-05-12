@@ -16,7 +16,7 @@ require_once '../layouts/header.php';
         }
         ?>
 
-        <form action="../controllers/AuthController.php?action=register" method="POST">
+        <form action="/dulces_artesanales/controllers/AuthController.php?action=register" method="POST">
             <div class="form-group">
                 <label for="nombre_usuario">Nombre de Usuario</label>
                 <input type="text" id="nombre_usuario" name="nombre_usuario" class="form-control" required 
@@ -48,7 +48,7 @@ require_once '../layouts/header.php';
         </form>
 
         <div class="text-center mt-3">
-            <p>¿Ya tienes una cuenta? <a href="login.php" style="color: var(--primary-green);">Inicia sesión aquí</a></p>
+            <p>¿Ya tienes una cuenta? <a href="/dulces_artesanales/views/auth/login.php" style="color: var(--primary-green);">Inicia sesión aquí</a></p>
         </div>
     </div>
 </div>

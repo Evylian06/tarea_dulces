@@ -19,7 +19,7 @@ require_once '../layouts/header.php';
         }
         ?>
 
-        <form action="../controllers/AuthController.php?action=login" method="POST">
+        <form action="/dulces_artesanales/controllers/AuthController.php?action=login" method="POST">
             <div class="form-group">
                 <label for="correo">Correo Electrónico</label>
                 <input type="email" id="correo" name="correo" class="form-control" required 
@@ -39,7 +39,7 @@ require_once '../layouts/header.php';
         </form>
 
         <div class="text-center mt-3">
-            <p>¿No tienes una cuenta? <a href="register.php" style="color: var(--primary-green);">Regístrate aquí</a></p>
+            <p>¿No tienes una cuenta? <a href="/dulces_artesanales/views/auth/register.php" style="color: var(--primary-green);">Regístrate aquí</a></p>
         </div>
     </div>
 </div>
