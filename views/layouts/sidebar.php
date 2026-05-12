@@ -3,17 +3,13 @@ $current_page = isset($_GET['page']) ? $_GET['page'] : 'dashboard';
 $user = getCurrentUser();
 ?>
 
-<!-- Mobile Navigation Bar - Standard Mobile Design -->
+<!-- Mobile Navigation Bar - Bottom Navigation like WhatsApp -->
 <nav class="mobile-nav">
     <div class="mobile-nav-container">
-        <div class="mobile-nav-title">
-            <span class="material-icons" style="vertical-align: middle; margin-right: 5px;">cake</span>
-            Dulces Artesanales
-        </div>
         <ul class="nav-menu">
             <li>
                 <a href="/dulces_artesanales/views/dashboard/index.php?page=dashboard" class="<?php echo $current_page == 'dashboard' ? 'active' : ''; ?>">
-                    <span class="material-icons">dashboard</span>
+                    <span class="material-icons">home</span>
                     <span>Inicio</span>
                 </a>
             </li>
