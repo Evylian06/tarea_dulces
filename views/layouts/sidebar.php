@@ -49,11 +49,9 @@ $items = [
                 </a>
             </li>
         <?php endforeach; ?>
-        <li class="menu-divider">
-            <a href="<?php echo app_url('controllers/AuthController.php?action=logout'); ?>">
-                <span class="material-icons">logout</span>
-                Cerrar Sesion
-            </a>
-        </li>
     </ul>
+    <a href="<?php echo app_url('controllers/AuthController.php?action=logout'); ?>" class="sidebar-logout">
+        <span class="material-icons">logout</span>
+        Cerrar Sesion
+    </a>
 </aside>
