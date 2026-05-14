@@ -1,5 +1,5 @@
 <?php
-// Main entry point - redirect to login
-header("Location: views/auth/login.php");
-exit();
+require_once __DIR__ . '/config/paths.php';
+
+redirect_to('views/public/home.php');
 ?>

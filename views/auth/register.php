@@ -1,5 +1,11 @@
 <?php
-$page_title = "Registro - Dulces Artesanales";
+require_once __DIR__ . '/../../config/auth.php';
+
+if (isLoggedIn()) {
+    redirect_to('views/dashboard/index.php?page=dashboard');
+}
+
+$page_title = "Registro - EVYAN Fitness";
 $page_css = "auth.css";
 require_once '../layouts/header.php';
 ?>
@@ -9,14 +15,13 @@ require_once '../layouts/header.php';
         <section class="auth-panel">
             <div>
                 <div class="brand-mark">
-                    <span class="brand-icon material-icons">bakery_dining</span>
                     <div class="brand-text">
-                        <strong>Dulces Artesanales</strong>
-                        <span>Pasteleria formal</span>
+                        <strong>EVYAN FITNESS</strong>
+                        <span>GYMNASIO</span>
                     </div>
                 </div>
                 <h1>Usuarios para operar con orden.</h1>
-                <p>Crea una cuenta para registrar ventas, clientes y productos con una misma identidad visual.</p>
+                <p>Crea una cuenta para registrar tu progreso</p>
             </div>
             <div class="auth-highlights">
                 <span><span class="material-icons">lock</span> Credenciales protegidas</span>
@@ -37,7 +42,7 @@ require_once '../layouts/header.php';
             }
             ?>
 
-            <form action="/dulces_artesanales/controllers/AuthController.php?action=register" method="POST">
+            <form action="<?php echo app_url('controllers/AuthController.php?action=register'); ?>" method="POST">
                 <div class="form-group">
                     <label for="nombre_usuario">Nombre de usuario</label>
                     <input type="text" id="nombre_usuario" name="nombre_usuario" class="form-control" required
@@ -69,7 +74,7 @@ require_once '../layouts/header.php';
             </form>
 
             <div class="text-center mt-3">
-                <p>Ya tienes una cuenta? <a href="/dulces_artesanales/views/auth/login.php">Inicia sesion aqui</a></p>
+                <p>Ya tienes una cuenta? <a href="<?php echo app_url('views/auth/login.php'); ?>">Inicia sesion aqui</a></p>
             </div>
         </div>
     </div>

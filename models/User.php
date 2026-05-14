@@ -44,7 +44,7 @@ class User {
         $stmt = $this->conn->prepare($query);
 
         $this->contrasena = password_hash($this->contrasena, PASSWORD_DEFAULT);
-        $this->rol = 'usuario';
+        $this->rol = 'recepcion';
         $this->estado = 'activo';
 
         $stmt->bindParam(":nombre_usuario", $this->nombre_usuario);

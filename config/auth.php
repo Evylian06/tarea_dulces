@@ -1,5 +1,9 @@
 <?php
-session_start();
+require_once __DIR__ . '/paths.php';
+
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
 
 function isLoggedIn() {
     return isset($_SESSION['user_id']) && !empty($_SESSION['user_id']);
@@ -7,8 +11,7 @@ function isLoggedIn() {
 
 function requireLogin() {
     if (!isLoggedIn()) {
-        header("Location: ../views/auth/login.php");
-        exit();
+        redirect_to('views/auth/login.php');
     }
 }
 
@@ -19,8 +22,7 @@ function getUserRole() {
 function requireAdmin() {
     requireLogin();
     if (getUserRole() !== 'admin') {
-        header("Location: ../views/dashboard/index.php?error=Acceso denegado");
-        exit();
+        redirect_to('views/dashboard/index.php?error=' . urlencode('Acceso denegado'));
     }
 }
 
@@ -38,7 +40,6 @@ function getCurrentUser() {
 
 function logout() {
     session_destroy();
-    header("Location: ../views/auth/login.php");
-    exit();
+    redirect_to('views/public/home.php');
 }
 ?>

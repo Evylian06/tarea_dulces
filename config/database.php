@@ -1,7 +1,7 @@
 <?php
 class Database {
     private $host = "localhost";
-    private $db_name = "dulces_artesanales";
+    private $db_name = "gimnasioEvy";
     private $username = "root";
     private $password = "";
     public $conn;

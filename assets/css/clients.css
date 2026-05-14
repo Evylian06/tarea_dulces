@@ -1,13 +1,13 @@
 .clients-toolbar {
-    border-left: 4px solid var(--brand-pink);
+    border-left: 4px solid #ff5900;
 }
 
 .clients-toolbar .form-control {
-    background: #fffafd;
+    background: #ffffff;
 }
 
 .clients-table .table th {
-    background: #f8edf8;
+    background: #fff7cc;
 }
 
 .clients-table tbody td:first-child {

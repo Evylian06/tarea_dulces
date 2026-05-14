@@ -1,5 +1,5 @@
 .orders-toolbar {
-    border-left: 4px solid var(--accent-mint);
+    border-left: 4px solid #ffd900;
 }
 
 .status-filter {
@@ -22,7 +22,7 @@
 }
 
 .order-total {
-    background: #fff8fd;
+    background: #fff7cc;
     border-color: var(--brand-pink);
     color: var(--brand-plum);
     font-weight: 800;
